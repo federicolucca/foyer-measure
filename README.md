@@ -6,6 +6,8 @@ Code and protocol accompanying the preprint
 
 Project page: <https://federicolucca.github.io/foyer-measure/> (source in `docs/`).
 
+**Field guide.** The protocol behind these papers, cut down to one week for anyone measuring an agent on their own data: *Measure Before You Train* (free PDF at fedeaidev.com/measure-before-you-train; kit at github.com/federicolucca/measure-before-you-train).
+
 The paper measures how well different systems — production keyword rules, a TF-IDF + logistic-regression baseline, local and hosted typed decision models (Tev1, Nimble, Jeva, Jev) and hosted generative LLMs — make the routing decisions of a personal email agent: message type, urgency, and three switches (needs-reply, action-48h, is-noise). This repository contains everything needed to run the same measurement on **your own** inbox. **No emails, labels or per-email results are included: the data in the paper are the author's private correspondence and are not released.**
 
 ## What is here
